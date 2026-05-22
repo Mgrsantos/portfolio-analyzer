@@ -3,7 +3,7 @@ from src.risk_calculator import calculate_metrics
 from src.report_generator import plot_prices, plot_monte_carlo, export_metrics_csv
 
 # Ativos brasileiros — pode trocar à vontade!
-TICKERS = ["PETR4.SA", "VALE3.SA", "ITUB4.SA"]
+TICKERS = ["AAPL", "MSFT", "AMZN"]
 PERIOD = "1y"
 
 if __name__ == "__main__":
