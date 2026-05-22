@@ -1,9 +1,0 @@
-[
-  "tests/tests/test_risk_calculator.py::test_calculate_metrics_columns",
-  "tests/tests/test_risk_calculator.py::test_calculate_metrics_index",
-  "tests/tests/test_risk_calculator.py::test_calculate_returns_shape",
-  "tests/tests/test_risk_calculator.py::test_calculate_returns_values",
-  "tests/tests/test_risk_calculator.py::test_monte_carlo_keys",
-  "tests/tests/test_risk_calculator.py::test_monte_carlo_positive_prices",
-  "tests/tests/test_risk_calculator.py::test_monte_carlo_shape"
-]
