@@ -1,6 +1,6 @@
 # 📊 Portfolio Analyzer
 
-Projeto acadêmico desenvolvido para aplicar conceitos de **finanças quantitativas** com Python, incluindo análise de risco, métricas de retorno e simulação de Monte Carlo aplicadas a ações da B3.
+Projeto acadêmico desenvolvido para aplicar conceitos de **finanças quantitativas** com Python, incluindo análise de risco, métricas de retorno e simulação de Monte Carlo.
 
 > 💡 Motivação: explorar na prática como ferramentas de análise quantitativa são usadas no mercado financeiro, combinando programação e conceitos de investimento.
 
